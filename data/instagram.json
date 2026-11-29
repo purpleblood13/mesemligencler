@@ -11,6 +11,46 @@
   ],
   "gonderiler": [
     {
+      "code": "DgVAbLbDaIw",
+      "tarih": "2026-11-29",
+      "caption": "KÖLE DEĞİL ÖĞRENCİYİZ!\n\nMESEM'DE SÖMÜRÜYE SON!\n\nMESEM'liler olarak biz de sendikaların çağrısıyla Kartal Meydan'da haklarımızı savunmak için bir aradaydık!\n\n#Kartal #MESEM #ÇocukİşçilikYasaklansın",
+      "tur": "carousel",
+      "gorsel": "assets/insta/DgVAbLbDaIw_0.webp",
+      "url": "https://www.instagram.com/p/DgVAbLbDaIw/",
+      "begeni": 1550,
+      "yorum": 55,
+      "medya": [
+        {
+          "tur": "image",
+          "src": "assets/insta/DgVAbLbDaIw_0.webp",
+          "poster": null,
+          "en": 1080,
+          "boy": 719
+        },
+        {
+          "tur": "image",
+          "src": "assets/insta/DgVAbLbDaIw_1.webp",
+          "poster": null,
+          "en": 1080,
+          "boy": 719
+        },
+        {
+          "tur": "image",
+          "src": "assets/insta/DgVAbLbDaIw_2.webp",
+          "poster": null,
+          "en": 1080,
+          "boy": 719
+        },
+        {
+          "tur": "image",
+          "src": "assets/insta/DgVAbLbDaIw_3.webp",
+          "poster": null,
+          "en": 1080,
+          "boy": 720
+        }
+      ]
+    },
+    {
       "code": "DgPMEr5tAVO",
       "tarih": "2026-11-27",
       "caption": "29 Kasım Pazar, saat 13.00'te Kartal Meydanı'ndayız ve kendi pankartımızla yürüyoruz! Genç işçiler de işçi sınıfıyla omuz omuza yürümeli. Sen de gel, sen yoksan bir kişi eksiğiz.\n\n📍 Buluşma: saat 12.00, Başak Marmaray durağı\nMiting yalnızca İstanbul'da. İstanbul içindeki diğer buluşma noktaları için bize DM at!\n\n#29Kasım #Kartal #MESEM #MESEMliGençler #Gençİşçiler",
@@ -302,32 +342,13 @@
           "boy": 1080
         }
       ]
-    },
-    {
-      "code": "Dfpb20ptNhg",
-      "tarih": "2026-11-12",
-      "caption": "Çocuklar devlet eliyle MESEM’lerde katledilirken, sana huzur yok Yusuf Tekin!",
-      "tur": "video",
-      "gorsel": "assets/insta/Dfpb20ptNhg.webp",
-      "url": "https://www.instagram.com/p/Dfpb20ptNhg/",
-      "begeni": 5026,
-      "yorum": 146,
-      "medya": [
-        {
-          "tur": "video",
-          "src": "assets/insta/Dfpb20ptNhg_0.mp4",
-          "poster": "assets/insta/Dfpb20ptNhg_0.webp",
-          "en": 720,
-          "boy": 406
-        }
-      ]
     }
   ],
   "profil": {
     "ad": "MESEM'li Gençler",
     "bio": "MESEM'li Gençler Haberleşme ve Dayanışma Ağı",
-    "gonderiSayisi": 200,
-    "takipci": 54276,
+    "gonderiSayisi": 201,
+    "takipci": 55356,
     "takip": 14,
     "link": null
   }
