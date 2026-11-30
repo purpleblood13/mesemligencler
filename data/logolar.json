@@ -64,5 +64,15 @@
     "tur": "gazete",
     "hesap": "@t24comtr",
     "dosya": "assets/logos/t24.webp"
+  },
+  "yeni-parti": {
+    "ad": "Yeni Parti",
+    "tur": "parti",
+    "dosya": "assets/logos/yeni-parti.webp"
+  },
+  "iyi-parti": {
+    "ad": "İYİ Parti",
+    "tur": "parti",
+    "dosya": "assets/logos/iyi-parti.webp"
   }
 }
