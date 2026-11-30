@@ -52,6 +52,7 @@
   const LOGO_SLUG = {
     Evrensel: "evrensel", "Genç Hayat": "genc-hayat", BirGün: "birgun", "Artı Gerçek": "arti-gercek", Bianet: "bianet", T24: "t24",
     CHP: "chp", "DEM Parti": "dem-parti", EMEP: "emep", "DEVA Partisi": "deva", "Saadet Partisi": "saadet", TİP: "tip",
+    "Yeni Parti": "yeni-parti", "İYİ Parti": "iyi-parti",
   };
 
   /** Gazete ya da parti adından logo dosyası; yoksa boş döner. */
