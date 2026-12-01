@@ -88,7 +88,8 @@ def detail(op, kanun_id):
     url = DETAIL_URL.format(id=kanun_id)
     page = c.fetch_text(url, opener=op)
     text = c.strip_tags(page)
-    m = re.search(r"Önergenin Muhatabı\s+(.*?)\s+Önergeyi Cevaplayan", text)
+    # Muhatabın ardından cevap durumuna göre "Önergeyi (Süre Dışı) Cevaplayan" ya da "Son Durumu" gelir.
+    m = re.search(r"Önergenin Muhatabı\s+(.*?)\s+(?:Önergeyi|Son Durumu)", text)
     muhatap = None
     if m:
         # "Çalışma Ve Sosyal Güvenlik Bakanı Vedat IŞIKHAN" → "Çalışma ve Sosyal Güvenlik Bakanı"
