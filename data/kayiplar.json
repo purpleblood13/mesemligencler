@@ -362,8 +362,8 @@
      "tarih": "2026-09-28",
      "isKolu": "inşaat",
      "olay": "Yüksekten düşerek hayatını kaybetti",
-     "mesem": false,
-     "kaynakUrl": "https://www.urfanatik.com/gaziantepte-insaatin-6nci-katindan-dusen-17-yasindaki-isci-hayatini-kaybetti",
+     "mesem": true,
+     "kaynakUrl": "https://www.evrensel.net/haber/6012067/ilk-is-gununde-yasamini-yitiren-17-yasindaki-mesem-ogrencisi-halil-ibrahim-yagiz-in-ailesi-adalet-bekliyor",
      "isig": {
       "no": 65,
       "kod": "Dd3mfmKjV34",
@@ -372,7 +372,8 @@
       "il": "Gaziantep",
       "olay": "Çalıştığı inşaatın 6.katından düşerek hayatını kaybetti",
       "mesem": false
-     }
+     },
+     "not": "MESEM öğrencisiydi, MESEM'deki ilk iş gününde hayatını kaybetti (Evrensel). İSİG paylaşımında MESEM bilgisi yok."
     },
     {
      "ad": "Halime Okkalı",
