@@ -24,9 +24,11 @@
 
   /** "2026-11-16" -> "16 Kasım 2026"; tarih yoksa boş. */
   function formatDate(iso) {
-    const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(iso || "");
+    // "2026-08" gibi yalnızca ayı bilinen tarihler (ör. İSİG aylık raporundan) "Ağustos 2026" yazılır.
+    const m = /^(\d{4})-(\d{2})(?:-(\d{2}))?$/.exec(iso || "");
     if (!m) return "";
-    return `${Number(m[3])} ${MONTHS[Number(m[2]) - 1]} ${m[1]}`;
+    const month = `${MONTHS[Number(m[2]) - 1]} ${m[1]}`;
+    return m[3] ? `${Number(m[3])} ${month}` : month;
   }
 
   function bindMenu(header, menu) {

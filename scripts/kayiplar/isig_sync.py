@@ -16,6 +16,9 @@ Seçenekler: --dry-run (hiçbir şey yazma), --push (uzak main'e eşitle, commit
 Nerede çalışır: GitHub Actions (.github/workflows/kayiplar.yml). discover saat başı (profil embed'i
 son ~6 paylaşımı gösterir, İSİG günde ~8 paylaşım yapar), verify her sabah 09:00'da (İstanbul).
 
+Yıl alanı "isigSayisi": İSİG'in o yıl için duyurduğu en yüksek çocuk işçi ölümü sıra numarası. Sayaçlı her
+paylaşımda büyütülür; sitede yılın "en az" sayısı budur (isim listesi daha kısa kalabilir).
+
 Kayıt alanları (data/kayiplar.json): ad, yas, il, tarih, isKolu, olay, mesem, kaynakUrl, not,
 ve "isig": {no, kod, ad, yas, il, olay, mesem}. "isig", İSİG'in en son okunan halidir; bir alan
 İSİG'de değişince (yaş düzeltmesi, MESEM bilgisi, ölüm nedeni) kayıttaki karşılığı da güncellenir.
@@ -313,6 +316,11 @@ def find_existing(data, parsed, code, day):
     for _, rec in all_records(data):
         if not rec.get("tarih") or not day:
             continue
+        # Yalnızca ayı bilinen kayıtlar ("2026-08", İSİG aylık raporundan) aynı yıl içinde adla eşleşir.
+        if len(rec["tarih"]) == 7:
+            if rec["tarih"][:4] == day[:4] and norm_name(rec.get("ad")) == key:
+                return rec
+            continue
         gap = abs((datetime.fromisoformat(rec["tarih"]) - datetime.fromisoformat(day)).days)
         if gap > 60:
             continue
@@ -331,9 +339,26 @@ def snapshot(parsed, code):
     return {"no": parsed["no"], "kod": code, **{f: parsed[f] for f in WATCHED_FIELDS}}
 
 
+def bump_count(data, day, no, log):
+    """İSİG'in sayacı ("Bu yıl tespit edebildiğimiz 81. ...") yılın en az sayısıdır; büyüdüyse yazılır."""
+    if not no or not day:
+        return False
+    year = next((y for y in data["yillar"] if y["yil"] == int(day[:4])), None)
+    if year is None or (year.get("isigSayisi") or 0) >= no:
+        return False
+    year["isigSayisi"] = no
+    log(f"  # {day[:4]} için İSİG sayısı: en az {no}")
+    return True
+
+
 def add_or_link(data, code, parsed, day, log):
     """Yeni kaydı ekler; aynı kişi zaten varsa yalnızca İSİG bağlantısını iliştirir (elle girilmiş alanlara dokunmaz)."""
     day = resolve_day(parsed, day)
+    changed = add_or_link_record(data, code, parsed, day, log)
+    return bump_count(data, day, parsed.get("no"), log) or changed
+
+
+def add_or_link_record(data, code, parsed, day, log):
     existing = find_existing(data, parsed, code, day)
     if existing is not None:
         if (existing.get("isig") or {}).get("kod") == code:
