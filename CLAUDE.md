@@ -28,12 +28,12 @@ Derleme aracı ve framework yok: düz HTML, CSS ve JS. Python betikleri veriyi v
 | `data/onergeler.json`, `data/haberler.json`, `data/mektuplar.json` (yeni kayıtlar), `assets/news/` | `scripts/sync/` (`veri.yml` otomatik çalıştırır) | elle: `python scripts/sync/<bot>.py --dry-run` |
 | `data/kayiplar.json` (yeni kayıtlar, `isig` alanı) | `scripts/kayiplar/isig_sync.py` (`kayiplar.yml` otomatik çalıştırır) | geçmişe dönük tamamlama için elle `codes KOD` |
 | `js/logo-points.js` | `scripts/logo_points.py` | logo değişince |
-| `og.jpg` | `scripts/make_og.py` | paylaşım görseli değişince |
+| `og/<sayfa>.jpg`, `og/kartlar.json`, HTML'deki `og:image` adresleri | `scripts/og/make_cards.py` (şablon `scripts/og/card.html`), ardından `build_chrome.py`; `og.yml` her sabah çalıştırır | kart tasarımı değişince; veri değişince kendiliğinden |
 | `css/fonts.css`, `assets/fonts/` | `scripts/fetch_fonts.py` | yazı tipi değişince (tek seferlik) |
 
 Bu dosyaları elle değiştirme; kaynağı (JSON ya da betik) düzelt, betiği çalıştır, iki değişikliği birlikte commit et.
 
-Bu makinede (Windows) Python komutu `python`; betiklerdeki `python3` örneklerini `python` diye çalıştır. `logo_points.py`, `make_og.py` ve Instagram betikleri Pillow ister.
+Bu makinede (Windows) Python komutu `python`; betiklerdeki `python3` örneklerini `python` diye çalıştır. `logo_points.py`, `scripts/og/make_cards.py` ve Instagram betikleri Pillow ister; kart betiği ayrıca Edge ya da Chrome ister.
 
 ## Kod kuralları
 
@@ -132,6 +132,7 @@ Tek istisna veri botlarıdır; hepsi `mesemli-sync` adıyla doğrudan `main`'e c
 
 - Kayıplar ve diğer veriler: `.github/workflows/kayiplar.yml` ve `.github/workflows/veri.yml` (GitHub Actions) yalnızca `data/*.json`, `js/data.js` ve `assets/news/`'e yazar. Ayrıntı: `scripts/kayiplar/README.md`, `scripts/sync/README.md`.
 - Akış: `.github/workflows/insta.yml` (GitHub Actions, saat başı) `scripts/insta/sync_latest.py`'yi çalıştırır; yalnızca `data/instagram.json`, `js/data.js` ve `assets/insta/`'ya yazar. Akışta en yeni 12 gönderi tutulur. Ayrıntı: `scripts/insta/README.md`.
+- Paylaşım kartları: `.github/workflows/og.yml` (her sabah 09:30) yalnızca `og/` ve HTML'lerdeki `<!--meta-->` bloklarına yazar. Ayrıntı: `scripts/og/make_cards.py`.
 
 `main` için ruleset eklenirse GitHub Actions bypass listesine eklenmeli.
 
@@ -143,5 +144,5 @@ Sıra: PR birleşir → Actions sekmesinde "Deploy to GitHub Pages" iş akışı
 
 - İş akışı yalnızca sitenin dosyalarını kopyalar: `scripts/`, `data/`, `assets/mektup/`, `.github/` ve `*.md` yayına gitmez. Yeni bir site dışı klasör eklenirse `pages.yml`'deki hariç tutma listesine eklenir.
 - css/js adreslerindeki `?v=` damgası yayında commit zamanıyla yenilenir; depodaki `?v=` değerleri önemli değil, elle değiştirilmez.
-- `og.jpg` yeniden üretilecekse Pillow ve Poppins ExtraBold TTF gerekir: `python scripts/make_og.py --font <yol>`. Font depoya girmez (`scripts/fonts/` yok sayılır).
+- Paylaşım kartları sayfa başınadır (`og/<sayfa>.jpg`). Elle yenilemek için `python scripts/og/make_cards.py` ve `python scripts/build_chrome.py`; yalnızca içeriği değişen kart yazılır. `og:image` adresindeki `?h=` kartın içeriğinden hesaplanır, `?v=` damgasıyla karışmasın diye ayrı parametredir.
 - Domain ayarları: repo Settings → Pages'te kaynak "GitHub Actions", özel domain `mesemligencler.com`, "Enforce HTTPS" açık. Hostinger DNS'inde `@` için GitHub Pages A kayıtları, `www` için `purpleblood13.github.io` CNAME kaydı var. DNS'i değiştirmeden önce kullanıcıya sorulur.

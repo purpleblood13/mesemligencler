@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<!-- Paylaşım kartı şablonu (1200x630). scripts/og/make_cards.py her sayfa için ?p=<sayfa> ile açıp
+     görüntüsünü og/<sayfa>.jpg olarak kaydeder. Yazı tipleri, renkler ve veri sitenin kendisinden gelir;
+     böylece kartlar sitedeki sayıları (kayıplar, haber, önerge) güncel gösterir. -->
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<link rel="stylesheet" href="../../css/tokens.css">
+<style>
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 630px; overflow: hidden; background: var(--bg); color: var(--ink); }
+  body { font-family: var(--font-body); -webkit-font-smoothing: antialiased; }
+  .card { position: relative; width: 1200px; height: 630px; display: grid; grid-template-columns: 560px 1fr; overflow: hidden; }
+  /* Sol: marka, başlık, cümle, adres */
+  .left { position: relative; z-index: 2; padding: 64px 0 56px 72px; display: flex; flex-direction: column; }
+  .brand { display: flex; align-items: center; gap: 14px; font-family: var(--font-display); font-weight: 700; font-size: 26px; letter-spacing: -.01em; }
+  .brand img { width: 52px; height: 52px; border-radius: 50%; }
+  .kicker { margin-top: auto; color: var(--c1); font-family: var(--font-display); font-weight: 700; font-size: 24px; letter-spacing: .02em; text-transform: uppercase; }
+  h1 { font-family: var(--font-display); font-weight: 800; font-size: 88px; line-height: .98; letter-spacing: -.035em; margin-top: 14px; }
+  h1.sm { font-size: 72px; }
+  .lead { margin-top: 22px; color: var(--muted); font-size: 27px; line-height: 1.35; max-width: 470px; }
+  .url { margin-top: auto; padding-top: 28px; color: var(--muted); font-size: 22px; font-weight: 600; letter-spacing: .01em; }
+  .url b { color: var(--ink); font-weight: 600; }
+  /* Sağ: sayfaya özel görsel */
+  .right { position: relative; z-index: 1; }
+  .bar { position: absolute; left: 0; top: 0; bottom: 0; width: 10px; background: var(--c1); z-index: 3; }
+
+  /* ana sayfa: logo ağı */
+  canvas.net { position: absolute; right: 30px; top: 50%; transform: translateY(-50%); }
+
+  /* biz kimiz: talepler */
+  .demands { position: absolute; inset: 70px 64px 70px 30px; display: flex; flex-direction: column; justify-content: center; gap: 20px; }
+  .demand { display: flex; gap: 18px; align-items: flex-start; font-family: var(--font-display); font-weight: 700; font-size: 31px; line-height: 1.15; letter-spacing: -.015em; }
+  .demand i { flex: none; width: 16px; height: 16px; border-radius: 50%; margin-top: 10px; }
+
+  /* kayıplar: sayı ve isim duvarı */
+  .wall { position: absolute; inset: -10px -20px -10px -40px; display: flex; flex-wrap: wrap; align-content: center; gap: 6px 16px; font-family: var(--font-display); font-weight: 600; font-size: 22px; color: rgb(254 252 250 / .14); line-height: 1.3; }
+  .wall .m { color: rgb(239 90 67 / .45); }
+  .wall::after { content: ""; position: absolute; inset: 0; background: radial-gradient(ellipse 62% 58% at 50% 50%, var(--bg) 35%, transparent 75%); }
+  .toll { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; z-index: 2; }
+  .toll .en { font-family: var(--font-display); font-weight: 700; font-size: 34px; color: var(--muted); }
+  .toll .n { font-family: var(--font-display); font-weight: 800; font-size: 230px; line-height: .9; letter-spacing: -.05em; color: var(--c1); }
+  .toll .t { margin-top: 10px; font-size: 26px; color: var(--ink); max-width: 420px; line-height: 1.3; }
+
+  /* mektuplar: mektup kâğıdı */
+  .paper { position: absolute; right: 64px; top: 78px; width: 520px; height: 470px; background: var(--ink); color: var(--bg); border-radius: 18px; padding: 46px 48px; transform: rotate(-2.5deg); box-shadow: 0 30px 60px rgb(0 0 0 / .45); }
+  .paper::before { content: "“"; position: absolute; top: -30px; left: 30px; font-family: var(--font-display); font-weight: 800; font-size: 150px; color: var(--c1); line-height: 1; }
+  .paper .q { font-family: var(--font-display); font-weight: 800; font-size: 40px; line-height: 1.1; letter-spacing: -.02em; margin-top: 26px; }
+  .paper .ex { margin-top: 22px; font-size: 22px; line-height: 1.45; color: #4a3d3a; display: -webkit-box; -webkit-line-clamp: 6; -webkit-box-orient: vertical; overflow: hidden; }
+  .paper .src { position: absolute; left: 48px; bottom: 40px; font-size: 21px; color: #6b5a56; font-weight: 600; }
+  .paper.back { transform: rotate(4deg); background: var(--surface-2); right: 40px; top: 70px; box-shadow: none; }
+  .paper.back::before { content: none; }
+
+  /* haberler: kaynak logoları ve manşetler */
+  .heads { position: absolute; inset: 60px 64px 60px 20px; display: flex; flex-direction: column; justify-content: center; gap: 16px; }
+  .head { display: flex; align-items: center; gap: 18px; background: var(--surface); border: 1px solid var(--line); border-radius: 16px; padding: 16px 20px; }
+  .head img { flex: none; width: 52px; height: 52px; border-radius: 50%; background: #fff; }
+  .head p { font-family: var(--font-display); font-weight: 700; font-size: 23px; line-height: 1.2; letter-spacing: -.01em; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .head small { display: block; color: var(--muted); font-family: var(--font-body); font-weight: 500; font-size: 17px; margin-bottom: 3px; }
+  .head:nth-child(2) { opacity: .75; } .head:nth-child(3) { opacity: .5; } .head:nth-child(4) { opacity: .28; }
+
+  /* önergeler: soru önergesi kartı */
+  .motion { position: absolute; right: 64px; top: 70px; width: 520px; height: 490px; background: var(--surface); border: 1px solid var(--line); border-radius: 22px; padding: 40px 44px; display: flex; flex-direction: column;
+    background-image: radial-gradient(rgb(254 252 250 / .08) 1.2px, transparent 1.2px); background-size: 22px 22px; }
+  .motion .tag { align-self: flex-start; background: var(--ink); color: var(--bg); font-family: var(--font-display); font-weight: 800; font-size: 22px; padding: 6px 12px; letter-spacing: .02em; }
+  .motion .who { margin-top: 34px; align-self: flex-start; background: var(--ink); color: var(--c2); font-family: var(--font-display); font-weight: 800; font-size: 30px; padding: 10px 18px; transform: rotate(-2deg); }
+  .motion .who small { display: block; color: var(--bg); font-size: 16px; text-align: center; }
+  .motion .q { margin-top: 30px; background: var(--c2); padding: 24px 26px; font-family: var(--font-display); font-weight: 800; font-size: 30px; line-height: 1.15; letter-spacing: -.015em; }
+  .motion .parties { margin-top: auto; display: flex; gap: 10px; }
+  .motion .parties img { width: 44px; height: 44px; border-radius: 50%; background: #fff; box-shadow: 0 0 0 3px var(--surface); }
+
+  /* akış: gönderi ızgarası */
+  .grid { position: absolute; right: 56px; top: 60px; display: grid; grid-template-columns: repeat(3, 172px); gap: 8px; transform: rotate(3deg); }
+  .grid img { width: 172px; height: 228px; object-fit: cover; border-radius: 10px; display: block; }
+
+  /* iletişim: DM balonları */
+  .chat { position: absolute; inset: 70px 64px 70px 40px; display: flex; flex-direction: column; justify-content: center; gap: 18px; }
+  .bubble { max-width: 440px; padding: 20px 26px; border-radius: 26px; font-size: 28px; line-height: 1.3; }
+  .bubble.in { background: var(--surface-2); border-bottom-left-radius: 6px; }
+  .bubble.out { align-self: flex-end; background: var(--c1); color: #fff; border-bottom-right-radius: 6px; }
+  .handles { display: flex; gap: 12px; margin-top: 10px; align-self: flex-end; }
+  .handles span { border: 1px solid var(--line-strong); border-radius: 999px; padding: 8px 16px; font-size: 20px; color: var(--muted); }
+</style>
+</head>
+<body>
+<div class="card" id="card"></div>
+<script src="../../js/data.js"></script>
+<script src="../../js/logo-points.js"></script>
+<script>
+(() => {
+  "use strict";
+  const D = window.MG_DATA;
+  const page = new URLSearchParams(location.search).get("p") || "index";
+  const esc = (s) => String(s ?? "").replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+  const fmt = (n) => Number(n).toLocaleString("tr-TR");
+  const logo = (slug) => `../../${D.logolar[slug].dosya}`;
+
+  const left = (kicker, title, lead, path, small) => `
+    <div class="bar"></div>
+    <div class="left">
+      <div class="brand"><img src="../../assets/logo/profile.jpg" alt="">MESEM'li Gençler</div>
+      ${kicker ? `<div class="kicker">${kicker}</div>` : ""}
+      <h1 class="${small ? "sm" : ""}" style="${kicker ? "" : "margin-top:auto"}">${title}</h1>
+      ${lead ? `<p class="lead">${lead}</p>` : ""}
+      <div class="url">mesemligencler.com${path ? `/<b>${path}</b>` : ""}</div>
+    </div>`;
+
+  const years = D.kayiplar.yillar;
+  const y0 = [...years].sort((a, b) => b.yil - a.yil)[0];
+  const yearTotal = Math.max(y0.isigSayisi || 0, y0.kisiler.length);
+  const mesemSince = Math.max(38, years.filter((y) => y.yil >= 2023).reduce((s, y) => s + y.kisiler.filter((k) => k.mesem).length, 0));
+
+  const CARDS = {
+    index: () => left("Haberleşme ve dayanışma ağı", "MESEM çocuk<br>işçiliğidir.",
+      "Haftada en az 4 gün fabrikada, bir gün okulda. Biz bu düzende okuyan ve çalışan liseliyiz.", "")
+      + `<div class="right"><canvas class="net" width="1040" height="1040" style="width:520px;height:520px"></canvas></div>`,
+
+    "biz-kimiz": () => left("Biz kimiz?", "Okulda<br>öğrenmek<br>istiyoruz.", "", "biz-kimiz", true)
+      + `<div class="right"><div class="demands">${[
+          ["MESEM programı iptal edilsin.", "var(--c1)"],
+          ["Çocuk işçilik yasaklansın.", "var(--c3)"],
+          ["İhtiyacı olan her öğrenciye burs verilsin.", "var(--ink)"],
+          ["Nitelikli mesleki eğitim hakkımız sağlansın.", "var(--c4)"],
+          ["Mesleki eğitim okullarda, parasız verilsin.", "var(--c2)"],
+        ].map(([t, c]) => `<div class="demand"><i style="background:${c}"></i>${t}</div>`).join("")}</div></div>`,
+
+    kayiplar: () => {
+      const names = years.flatMap((y) => y.kisiler).filter((k) => k.ad && !/bilinmiyor/i.test(k.ad)).slice(0, 170);
+      return left("Kayıplarımız", "Onları<br>unutmuyoruz.",
+        `2023'ten bu yana en az ${mesemSince} MESEM'li arkadaşımız iş cinayetinde hayatını kaybetti.`, "kayiplar", true)
+        + `<div class="right"><div class="wall">${names.map((k) => `<span class="${k.mesem ? "m" : ""}">${esc(k.ad)}</span>`).join("")}</div>
+           <div class="toll"><div class="en">${y0.yil}'da en az</div><div class="n">${yearTotal}</div>
+           <div class="t">çocuk işçi çalışırken hayatını kaybetti.</div></div></div>`;
+    },
+
+    mektuplar: () => {
+      const m = D.mektuplar.find((x) => x.baslik.length < 52) || D.mektuplar[0];
+      return left("Mektuplarımız", "Kendi<br>ağzımızdan.", "MESEM'de okuyan ve çalışan liselilerin mektupları.", "mektuplar", true)
+        + `<div class="right"><div class="paper back"></div><div class="paper"><div class="q">${esc(m.baslik)}</div>
+           <div class="ex">${esc((m.metin || []).join(" ").slice(0, 320))}</div>
+           <div class="src">${esc(m.kaynakAdi)}</div></div></div>`;
+    },
+
+    haberler: () => {
+      const seen = new Set();
+      const picks = [...D.haberler].sort((a, b) => String(b.tarih).localeCompare(String(a.tarih)))
+        .filter((h) => { const slug = { Evrensel: "evrensel", BirGün: "birgun", Bianet: "bianet", T24: "t24", "Genç Hayat": "genc-hayat" }[h.kaynak];
+          if (!slug || seen.has(h.kaynak)) return false; seen.add(h.kaynak); h._logo = slug; return true; }).slice(0, 4);
+      return left("Haberler", "MESEM<br>gündemi.", `MESEM üzerine çıkan ${fmt(D.haberler.length)} haber, tek yerde.`, "haberler", true)
+        + `<div class="right"><div class="heads">${picks.map((h) => `<div class="head"><img src="${logo(h._logo)}" alt="">
+           <div><small>${esc(h.kaynak)}</small><p>${esc(h.baslik)}</p></div></div>`).join("")}</div></div>`;
+    },
+
+    onergeler: () => {
+      const o = D.onergeler.find((x) => x.konu && x.konu.length < 90 && /öl|hayatını/i.test(x.konu)) || D.onergeler.find((x) => x.konu && x.konu.length < 80) || D.onergeler[0];
+      return left("Meclis Önergeleri", "Meclis<br>MESEM'i<br>soruyor.", `Milletvekillerinin TBMM'ye verdiği ${D.onergeler.length} önerge.`, "onergeler", true)
+        + `<div class="right"><div class="motion"><span class="tag">SORU ÖNERGESİ</span>
+           <div class="who">${esc(o.vekil.toLocaleUpperCase("tr"))}<small>${esc((o.parti || "").toLocaleUpperCase("tr"))}</small></div>
+           <div class="q">${esc(o.konu)}</div>
+           <div class="parties">${["dem-parti", "chp", "emep", "tip", "yeni-parti", "iyi-parti", "deva", "saadet"].map((s) => `<img src="${logo(s)}" alt="">`).join("")}</div>
+           </div></div>`;
+    },
+
+    akis: () => {
+      // Takipçi ve gönderi sayısı yazılmaz: her gün değişir, kart da her gün yeniden üretilip yayınlanırdı.
+      return left("Instagram Akışı", "Sesimizi<br>duyuruyoruz.", "MESEM'li Gençler'in Instagram paylaşımları.", "akis", true)
+        + `<div class="right"><div class="grid">${D.instagram.gonderiler.slice(0, 6).map((g) => `<img src="../../${g.gorsel}" alt="">`).join("")}</div></div>`;
+    },
+
+    iletisim: () => left("Bize ulaş", "Yalnız<br>değilsin.", "MESEM'de yaşadığını anlat, ekipten biri sana yazsın.", "iletisim", true)
+      + `<div class="right"><div class="chat">
+         <div class="bubble in">Merhaba, MESEM'de yaşadıklarımı anlatmak istiyorum.</div>
+         <div class="bubble out">Yalnız değilsin. Anlat, birlikte ne yapabileceğimize bakalım.</div>
+         <div class="handles"><span>Instagram</span><span>TikTok</span><span>X</span></div></div></div>`,
+  };
+
+  document.getElementById("card").innerHTML = (CARDS[page] || CARDS.index)();
+
+  // Ana sayfa kartı: logo ağının durağan hâli (js/network.js ile aynı palet)
+  const canvas = document.querySelector("canvas.net");
+  if (canvas && window.MG_LOGO) {
+    const ctx = canvas.getContext("2d");
+    const PALETTE = ["#ef5a43", "#c2402f", "#f3e9e4", "#ff9a5c"];
+    const S = canvas.width, LINK = 0.026 * S;
+    const pts = window.MG_LOGO.points.map(([x, y, c]) => [x * S, y * S, c]);
+    ctx.lineWidth = 2;
+    for (let i = 0; i < pts.length; i++) for (let j = i + 1; j < pts.length; j++) {
+      const [x1, y1, c1] = pts[i], [x2, y2, c2] = pts[j];
+      if (Math.abs(x1 - x2) > LINK || Math.abs(y1 - y2) > LINK || Math.hypot(x1 - x2, y1 - y2) > LINK) continue;
+      ctx.strokeStyle = PALETTE[c1 !== 2 ? c1 : c2]; ctx.globalAlpha = 0.5;
+      ctx.beginPath(); ctx.moveTo(x1, y1); ctx.lineTo(x2, y2); ctx.stroke();
+    }
+    ctx.globalAlpha = 1;
+    for (const [x, y, c] of pts) { ctx.fillStyle = PALETTE[c]; ctx.beginPath(); ctx.arc(x, y, 4.2, 0, Math.PI * 2); ctx.fill(); }
+  }
+})();
+</script>
+</body>
+</html>
