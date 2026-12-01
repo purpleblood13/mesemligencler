@@ -1,0 +1,38 @@
+# Paylaşım kartları: her sayfanın og/<sayfa>.jpg kartını güncel veriyle (kayıplar, haberler, önergeler,
+# mektuplar, Instagram) yeniden üretir. Yalnızca içeriği değişen kart yazılır; sayfaların og:image
+# adresindeki ?h= sürümü de değişir ve paylaşım önbellekleri yeni kartı çeker. Ayrıntı: scripts/og/make_cards.py
+name: Paylaşım kartları
+
+on:
+  schedule:
+    - cron: "30 6 * * *"  # 09:30 İstanbul: sabahki veri botlarından sonra
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  actions: write
+
+# Bütün veri botları main'e yazar; aynı anda çalışıp birbirinin push'unu bozmasınlar.
+concurrency:
+  group: veri-botlari
+  cancel-in-progress: false
+
+jobs:
+  cards:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Pillow
+        run: python3 -m pip install --quiet pillow
+
+      - name: Kartları üret ve sayfa başlıklarını güncelle
+        run: |
+          python3 scripts/og/make_cards.py
+          python3 scripts/build_chrome.py
+
+      - name: Değişiklik varsa main'e gönder ve yayınla
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash scripts/sync/publish.sh "chore(data): refresh share cards" og/ ./*.html

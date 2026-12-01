@@ -47,7 +47,7 @@ jobs:
 
       - name: Check required files
         run: |
-          for f in index.html css/site.css js/data.js js/common.js og.jpg css/fonts.css; do
+          for f in index.html css/site.css js/data.js js/common.js og/index.jpg css/fonts.css; do
             test -f "_site/$f" || { echo "missing: $f"; exit 1; }
           done
 

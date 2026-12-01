@@ -8,6 +8,7 @@ Kullanım: python3 scripts/build_chrome.py   (menü ya da bağlantı değişince
 Sayfalar <!--header-->...<!--/header--> ve <!--footer-->...<!--/footer--> işaretleri arasını kullanır;
 işaret yoksa body açılışından hemen sonra ve </main>'den hemen sonra eklenir.
 """
+import hashlib
 import html
 import os
 import re
@@ -40,7 +41,18 @@ ICONS = {
 }
 
 SITE_URL = "https://mesemligencler.com/"
-OG_IMAGE_ALT = "MESEM'li Gençler: MESEM çocuk işçiliğidir."
+OG_DIR = os.path.join(ROOT, "og")  # sayfa başına paylaşım kartları: scripts/og/make_cards.py
+
+
+def og_image(page):
+    """Sayfanın kartı ve içerikten türetilen sürüm; kart değişince paylaşım önbellekleri yenisini çeker."""
+    name = "index" if page == "index.html" else page[:-5]
+    path = os.path.join(OG_DIR, f"{name}.jpg")
+    if not os.path.exists(path):
+        name, path = "index", os.path.join(OG_DIR, "index.jpg")
+    version = hashlib.sha1(open(path, "rb").read()).hexdigest()[:8]
+    # ?v= değil: pages.yml yayında sayısal ?v= damgalarını commit zamanıyla değiştirir.
+    return f"{SITE_URL}og/{name}.jpg?h={version}"
 HOME_HREF = "./"  # ana sayfa: adres çubuğunda index.html görünmesin
 
 BRAND = f'<a class="brand" href="{HOME_HREF}"><img src="assets/logo/profile.jpg" alt="" width="38" height="38">MESEM\'li Gençler</a>'
@@ -125,10 +137,10 @@ def meta_html(page, title, description):
   <meta property="og:title" content="{attr(title)}">
   <meta property="og:description" content="{attr(description)}">
   <meta property="og:url" content="{attr(url)}">
-  <meta property="og:image" content="{SITE_URL}og.jpg">
+  <meta property="og:image" content="{og_image(page)}">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
-  <meta property="og:image:alt" content="{attr(OG_IMAGE_ALT)}">
+  <meta property="og:image:alt" content="{attr(title)}">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="stylesheet" href="css/bot.css?v=5">
   <!--/meta-->"""
