@@ -35,4 +35,5 @@ jobs:
       - name: Değişiklik varsa main'e gönder ve yayınla
         env:
           GH_TOKEN: ${{ github.token }}
-        run: bash scripts/sync/publish.sh "chore(data): refresh share cards" og/ ./*.html
+        run: |
+          bash scripts/sync/publish.sh "chore(data): refresh share cards" og/ ./*.html
