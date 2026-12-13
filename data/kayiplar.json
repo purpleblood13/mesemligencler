@@ -25,6 +25,26 @@
      }
     },
     {
+     "ad": "Halil İbrahim Yağız",
+     "yas": 17,
+     "il": "Gaziantep",
+     "tarih": "2026-09-28",
+     "isKolu": "inşaat",
+     "olay": "Yüksekten düşerek hayatını kaybetti",
+     "mesem": true,
+     "kaynakUrl": "https://www.evrensel.net/haber/6012067/ilk-is-gununde-yasamini-yitiren-17-yasindaki-mesem-ogrencisi-halil-ibrahim-yagiz-in-ailesi-adalet-bekliyor",
+     "isig": {
+      "no": 65,
+      "kod": "Dd3mfmKjV34",
+      "ad": "Halil Yağız",
+      "yas": 17,
+      "il": "Gaziantep",
+      "olay": "Çalıştığı inşaatın 6.katından düşerek hayatını kaybetti",
+      "mesem": false
+     },
+     "not": "MESEM öğrencisiydi, MESEM'deki ilk iş gününde hayatını kaybetti (Evrensel). İSİG paylaşımında MESEM bilgisi yok."
+    },
+    {
      "ad": "Yiğit Söyler",
      "yas": 17,
      "il": "Antalya",
@@ -116,6 +136,26 @@
      "mesem": true,
      "kaynakUrl": "https://x.com/isigmeclisi/status/2045481299750609263?s=20",
      "not": "MESEM işareti bircocukeksik.org kaydından alındı; kayıt metninde MESEM ibaresi geçmiyor"
+    },
+    {
+     "ad": "İshak Yusuf Pala",
+     "yas": 15,
+     "il": "İstanbul",
+     "tarih": "2026-12-13",
+     "isKolu": null,
+     "olay": "6 katlı bir binada çatı temizliği yaparken düşerek hayatını kaybetti",
+     "mesem": false,
+     "kaynakUrl": "https://www.instagram.com/p/Dg5WC4UIdrN/",
+     "not": "İSİG Meclisi paylaşımından otomatik eklendi; tarih paylaşım günüdür.",
+     "isig": {
+      "no": null,
+      "kod": "Dg5WC4UIdrN",
+      "ad": "İshak Yusuf Pala",
+      "yas": 15,
+      "il": "İstanbul",
+      "olay": "6 katlı bir binada çatı temizliği yaparken düşerek hayatını kaybetti",
+      "mesem": false
+     }
     },
     {
      "ad": "Ahmet Baytemur",
@@ -356,26 +396,6 @@
      }
     },
     {
-     "ad": "Halil İbrahim Yağız",
-     "yas": 17,
-     "il": "Gaziantep",
-     "tarih": "2026-09-28",
-     "isKolu": "inşaat",
-     "olay": "Yüksekten düşerek hayatını kaybetti",
-     "mesem": true,
-     "kaynakUrl": "https://www.evrensel.net/haber/6012067/ilk-is-gununde-yasamini-yitiren-17-yasindaki-mesem-ogrencisi-halil-ibrahim-yagiz-in-ailesi-adalet-bekliyor",
-     "isig": {
-      "no": 65,
-      "kod": "Dd3mfmKjV34",
-      "ad": "Halil Yağız",
-      "yas": 17,
-      "il": "Gaziantep",
-      "olay": "Çalıştığı inşaatın 6.katından düşerek hayatını kaybetti",
-      "mesem": false
-     },
-     "not": "MESEM öğrencisiydi, MESEM'deki ilk iş gününde hayatını kaybetti (Evrensel). İSİG paylaşımında MESEM bilgisi yok."
-    },
-    {
      "ad": "Halime Okkalı",
      "yas": 6,
      "il": "Şanlıurfa",
@@ -443,6 +463,39 @@
      "olay": "Trafik kazasında hayatını kaybetti",
      "mesem": false,
      "kaynakUrl": "https://medyabar.com/haber/28630876/findik-toplamak-icin-mardinden-gelmisti-denize-gitmek-isteyen-yusufun-yolculugu-faciayla-bitti"
+    },
+    {
+     "ad": "Mithat Özgür İnce",
+     "yas": null,
+     "il": null,
+     "tarih": "2026-08",
+     "isKolu": null,
+     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
+     "mesem": false,
+     "kaynakUrl": "https://www.isigmeclisi.org/21728-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-agustos-ayi",
+     "not": "İSİG'in Ağustos 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
+    },
+    {
+     "ad": "Muhammed Eren Tavuş",
+     "yas": null,
+     "il": null,
+     "tarih": "2026-08",
+     "isKolu": null,
+     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
+     "mesem": false,
+     "kaynakUrl": "https://www.isigmeclisi.org/21728-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-agustos-ayi",
+     "not": "İSİG'in Ağustos 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
+    },
+    {
+     "ad": "Halil İbrahim İne",
+     "yas": null,
+     "il": null,
+     "tarih": "2026-08",
+     "isKolu": null,
+     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
+     "mesem": false,
+     "kaynakUrl": "https://www.isigmeclisi.org/21728-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-agustos-ayi",
+     "not": "İSİG'in Ağustos 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
     },
     {
      "ad": "Yunus Emre Ömeroğlu",
@@ -546,6 +599,17 @@
      "kaynakUrl": "https://www.evrensel.net/haber/5995332/marasta-cocuk-isci-cinayeti-15-yasindaki-mehmet-eltutan-hayatini-kaybetti"
     },
     {
+     "ad": "Ali Baki",
+     "yas": null,
+     "il": null,
+     "tarih": "2026-07",
+     "isKolu": null,
+     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
+     "mesem": false,
+     "kaynakUrl": "https://www.isigmeclisi.org/21708-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-temmuz-ayind",
+     "not": "İSİG'in Temmuz 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
+    },
+    {
      "ad": "Mehmet Yalçınkaya",
      "yas": 12,
      "il": "Antalya",
@@ -629,6 +693,17 @@
      "kaynakUrl": "https://www.aksutvhaber.net/5-gundur-araniyordu-akintiya-kapilan-gulseren-sahinin-cansiz-bedenine-ulasildi/amp"
     },
     {
+     "ad": "İsmail Avcı",
+     "yas": null,
+     "il": null,
+     "tarih": "2026-06",
+     "isKolu": null,
+     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
+     "mesem": false,
+     "kaynakUrl": "https://www.isigmeclisi.org/21690-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-haziran-ayin",
+     "not": "İSİG'in Haziran 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
+    },
+    {
      "ad": "Muhammed Ali Tazegün",
      "yas": 16,
      "il": "Iğdır",
@@ -677,6 +752,17 @@
      "olay": "İş kazasında hayatını kaybetti",
      "mesem": false,
      "kaynakUrl": "https://x.com/isigmeclisi/status/2062987743534145887?s=20"
+    },
+    {
+     "ad": "Yusuf Oktay",
+     "yas": null,
+     "il": null,
+     "tarih": "2026-05",
+     "isKolu": null,
+     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
+     "mesem": false,
+     "kaynakUrl": "https://www.isigmeclisi.org/21671-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-mayis-ayind",
+     "not": "İSİG'in Mayıs 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
     },
     {
      "ad": "İbrahim El Sefer",
@@ -887,72 +973,6 @@
      "olay": "Yüksekten düşerek hayatını kaybetti",
      "mesem": false,
      "kaynakUrl": "https://x.com/isigmeclisi/status/2011354327017808286?s=20"
-    },
-    {
-     "ad": "Yusuf Oktay",
-     "yas": null,
-     "il": null,
-     "tarih": "2026-05",
-     "isKolu": null,
-     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
-     "mesem": false,
-     "kaynakUrl": "https://www.isigmeclisi.org/21671-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-mayis-ayind",
-     "not": "İSİG'in Mayıs 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
-    },
-    {
-     "ad": "İsmail Avcı",
-     "yas": null,
-     "il": null,
-     "tarih": "2026-06",
-     "isKolu": null,
-     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
-     "mesem": false,
-     "kaynakUrl": "https://www.isigmeclisi.org/21690-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-haziran-ayin",
-     "not": "İSİG'in Haziran 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
-    },
-    {
-     "ad": "Ali Baki",
-     "yas": null,
-     "il": null,
-     "tarih": "2026-07",
-     "isKolu": null,
-     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
-     "mesem": false,
-     "kaynakUrl": "https://www.isigmeclisi.org/21708-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-temmuz-ayind",
-     "not": "İSİG'in Temmuz 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
-    },
-    {
-     "ad": "Mithat Özgür İnce",
-     "yas": null,
-     "il": null,
-     "tarih": "2026-08",
-     "isKolu": null,
-     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
-     "mesem": false,
-     "kaynakUrl": "https://www.isigmeclisi.org/21728-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-agustos-ayi",
-     "not": "İSİG'in Ağustos 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
-    },
-    {
-     "ad": "Muhammed Eren Tavuş",
-     "yas": null,
-     "il": null,
-     "tarih": "2026-08",
-     "isKolu": null,
-     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
-     "mesem": false,
-     "kaynakUrl": "https://www.isigmeclisi.org/21728-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-agustos-ayi",
-     "not": "İSİG'in Ağustos 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
-    },
-    {
-     "ad": "Halil İbrahim İne",
-     "yas": null,
-     "il": null,
-     "tarih": "2026-08",
-     "isKolu": null,
-     "olay": "Yaşına, nerede ve nasıl hayatını kaybettiğine ulaşılamadı",
-     "mesem": false,
-     "kaynakUrl": "https://www.isigmeclisi.org/21728-cocuk-isciligine-ve-is-cinayetlerine-karsi-mucadeleye-agustos-ayi",
-     "not": "İSİG'in Ağustos 2026 aylık raporundaki isim listesinde ve 2025-2026 eğitim yılı çocuk işçi listesinde geçiyor."
     }
    ]
   },
