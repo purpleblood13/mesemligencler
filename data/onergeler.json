@@ -1,5 +1,53 @@
 [
  {
+  "vekil": "Uğur Bayraktutan",
+  "parti": "Yeni Parti",
+  "il": "Artvin",
+  "tur": "Yazılı soru",
+  "esasNo": "7/55142",
+  "tarih": "2026-12-04",
+  "muhatap": "Milli Eğitim Bakanı",
+  "konu": "MESEM'lerde eğitim alan öğrencilere ilişkin.",
+  "sorular": [
+   "Türkiye genelinde mesleki eğitim merkezlerinde öğrenim gören öğrenci sayısı kaçtır? Bu öğrencilerin il, sektör ve program türlerine göre dağılımı nedir?",
+   "Son beş yılda mesleki eğitim merkezlerinden mezun olan öğrenci sayısı kaçtır? Mezunlarm ne kadarı eğitim aldığı meslek dalında istihdam edilmiştir?",
+   "İşletmelerde uygulamalı eğitim gören öğrencilerin eğitim programlarma uygun faaliyetlerde bulunup bulunmadığı hangi ölçütlerle denetlenmektedir?",
+   "Mesleki eğitim kapsammda öğrenci kabul eden işletmelerin iş sağlığı ve güvenliği, usta öğretici yeterliliği ve eğitim koşulları bakımından denetim sayısı kaçtır?",
+   "Son beş yılda mesleki eğitim öğrencilerinin iş kazası geçirmesi nedeniyle Bakanlığınıza bildirilen olay sayısı kaçtır? Bu olaylar sonucunda hangi idari işlemler yapılmıştır?",
+   "Öğrencilerin eğitim amacı dışmda çahştmidığma ilişkin şikâyetler hangi kanallardan alınmakta ve bu şikâyetler ne kadar sürede sonuçlandınimaktadır?",
+   "Mesleki eğitim merkezlerinde öğrenim gören öğrencilerin yükseköğretime geçiş, mesleki yeterlilik belgesi edinme ve kendi işini kurma imkânlarını artırmak için hangi destekler sağlanmaktadır?",
+   "Mezunlarm istihdam durumunu izlemek ve mesleki eğitim programlarım sektörlerin ihtiyaçlarma göre güncellemek amacıyla Bakanlığmızca düzenli bir izleme sistemi yürütülmekte midir?"
+  ],
+  "url": "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/acf9e5a5-5bef-4cf3-80f3-01a24fa1f785",
+  "kaynakTuru": "TBMM"
+ },
+ {
+  "vekil": "Beritan Güneş Altın",
+  "parti": "DEM Parti",
+  "il": "Mardin",
+  "tur": "Yazılı soru",
+  "esasNo": "7/55011",
+  "tarih": "2026-12-03",
+  "muhatap": "Milli Eğitim Bakanı",
+  "konu": "MESEM kapsamında çalışan öğrencilerin yaşadıkları sorunlara ilişkin.",
+  "sorular": [
+   "MESEM kapsamında bulunan öğrencilerin cinsiyetlerine, yaş gruplarına, illere, sınıf düzeylerine, meslek alanlarına ve işletmelerin faaliyet gösterdiği sektörlere göre dağılımı nedir?",
+   "MESEM kapsamında çalıştırılan kız çocukların işyerlerinde cinsiyet temelli ayrımcılığa, psikolojik yıldırmaya (mobbing), fiziksel ve psikolojik şiddete, cinsel taciz ve istismara maruz bırakılmalannm önlenmesi amacıyla Bakanlığınızca hangi tedbirler alınmaktadır? İşletmelere yönelik denetimlerde kız çocuklann karşı karşıya kaldıkları risklerin tespit edilmesine ve önlenmesine yönelik özel bir denetim mekanizması bulunmakta mıdır?",
+   "2021-2026 yılları arasında MESEM kapsamında çalıştınlan kız çocukların işyerlerinde maruz bırakıldıkları şiddet, taciz ve istismara ilişkin Bakanlığınıza ulaşan başvuru ve şikâyet sayısı kaçtır? Bu başvuruların kaçı hakkında idari soruşturma başlatılmış, kaçı adli makamlara bildirilmiş ve kaç işletmeye yaptırım uygulanmıştır? Çocukların maruz bırakıldıkları hak ihlallerini güvenli, gizliliği esas alan ve işverenlerden bağımsız mekanizmalar aracılığıyla bildirmeleri sağlanmakta mıdır?",
+   "MESEM kapsamında bulunan öğrenci sayısı kaçtır? Bu öğrencilerin illere, sınıf düzeylerine, meslek alanlarına ve işletmelerin faaliyet gösterdiği sektörlere göre dağılımı nedir?",
+   "Eylül, Ekim ve Kasım 2026 dönemlerinde ücretleri ödenmeyen MESEM öğrencilerinin sayısı kaçtır? Bu öğrencilerin illere, meslek alanlarına ve sektörlere göre dağılımı nedir?",
+   "5 Ocak 2022 tarihli ve 5063 sayılı Cumhurbaşkanı Kararı ile uzatılan devlet katkısı uygulamasının 2025-2026 eğitim öğretim yılı sonunda sona ereceği önceden » r 35ol( bilinmesine rağmen, öğrencilerin ücretlerinin düzenli ödenmesini güvence altına alacak herhangi bir planlama neden yapılmamıştır?",
+   "Devlet katkısı uygulamasının sona ermesinin ardından işletmelerin öğrencilere ücret ödeme yükümlülüğü devam etmesine rağmen ücretlerin ödenmemesinin gerekçesi nedir? Ücretlerini alamayan öğrencilerin alacaklarının tahsil edilmesi ve mağduriyetlerinin giderilmesi için Bakanlığınızca hangi işlemler yapılmıştır? Ödenmeyen ücretlerin ne zaman ve hangi mekanizma aracılığıyla ödenmesi sağlanacaktır?",
+   "MESEM kapsamında çocukların çalıştırıldığı işletmelere İşsizlik Sigortası Fonundan aktarılan toplam kaynak yıl bazlı olarak ne kadardır?",
+   "MESEM kapsamında çalıştırılan çocukların çalışma sürelerine, hafta sonu çalışmalarına, izin haklarına ve fiilen yaptıkları işlere ilişkin Bakanlığınızın düzenli bir izleme ve denetim mekanizması bulunmakta mıdır? Çocuklann mesleki eğitim adı altında temizlik, servis ve benzeri yardımcı işlerde çalıştırılmasının önüne geçmek için hangi tedbirler alınmaktadır?",
+   "MESEM kapsamında çalıştırılan çocukların işyerlerinde fiziksel ve psikolojik şiddete, kötü muameleye ve diğer hak ihlallerine maruz kaldıklarına ilişkin Bakanlığınıza ulaşan başvuru ve şikâyet sayısı kaçtır? Bu başvuruların kaçı hakkında idari işlem başlatılmış, kaç işletmeye yaptırım uygulanmıştır?",
+   "MESEM kapsamında çalıştırılan çocukların iş kazası geçirme ve iş cinayetlerinde yaşamını yitirme sayılanna ilişkin Bakanlığınızın 2021-2026 yıllannı kapsayan verileri nelerdir? İşçi sağlığı ve iş güvenliği eğitimleri çocukların yaş ve gelişim özellikleri dikkate alınarak hem çocuklara hem de çocukların bulunduğu işletmelerdeki yetişkin çalışanlara verilmekte midir? İşletmelerdeki risklerin tespit edilmesi ve çocuklann tehlikeli işlerde çalıştırılmasının önlenmesi için hangi denetimler yapılmaktadır?",
+   "MESEM kapsamında çocukların çalıştırıldıkları işletmelere yönelik Bakanlık müfettişleri ve okul yönetimleri tarafından gerçekleştirilen denetimlerin sayısı kaçtır? Bir öğrencinin aynı işletmede bulunduğu süre boyunca kaç kez denetlenmesi öngörülmektedir? Denetimlerin kapsamı, yöntemi nedir? Denetimlerde öğrencilerle işverenlerden bağımsız ve doğmdan görüşülmesini sağlayan bir mekanizma bulunmakta mıdır?"
+  ],
+  "url": "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/1b763e86-c11c-486b-ac61-01a24f99a3ad",
+  "kaynakTuru": "TBMM"
+ },
+ {
   "vekil": "Sevda Karaca Demir",
   "parti": "EMEP",
   "il": "Gaziantep",
