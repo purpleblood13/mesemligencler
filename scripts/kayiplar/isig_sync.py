@@ -421,7 +421,8 @@ def process_codes(data, codes, seen, log):
 def verify(data, log):
     """İSİG kodu olan her kaydı yeniden okur; İSİG'de değişen alanları kayda yansıtır. Hiçbir kaydı silmez."""
     changed = False
-    targets = [(y, r) for y, r in all_records(data) if (r.get("isig") or {}).get("kod")]
+    # İSİG'in sildiği paylaşımlar ("silindi") bir daha okunmaz.
+    targets = [(y, r) for y, r in all_records(data) if (r.get("isig") or {}).get("kod") and not r["isig"].get("silindi")]
     log(f"doğrulanacak: {len(targets)} kayıt")
     for i, (year, rec) in enumerate(targets):
         if i:
@@ -431,7 +432,13 @@ def verify(data, log):
         try:
             caption, _ = fetch_post(code)
         except PostGone as e:
-            log(f"  ! {rec['ad']} ({code}): gönderiye ulaşılamadı, kayıt olduğu gibi bırakıldı: {e}")
+            # İSİG paylaşımı kaldırmış: kayıt silinmez (çocuk yine hayatını kaybetti), ama sitedeki "Kaynak"
+            # bağlantısı ölü kalmasın. gaps komutu bu kayıtları listeler; haber kaynağı elle eklenir.
+            old["silindi"] = True
+            if rec.get("kaynakUrl") == POST_URL.format(code=code):
+                rec["kaynakUrl"] = None
+            log(f"  ! {rec['ad']} ({code}): İSİG paylaşımı kaldırılmış; kaynak bağlantısı kaldırıldı: {e}")
+            changed = True
             continue
         except SyncError as e:
             log(f"  ! {rec['ad']} ({code}): {e}")
@@ -534,6 +541,11 @@ def run(args):
         year_no = datetime.now(ISTANBUL).year
         missing = gaps(data, year_no)
         print(f"{year_no} için eksik İSİG numaraları: {missing or 'yok'}")
+        sourceless = [r for _, r in all_records(data) if not r.get("kaynakUrl")]
+        if sourceless:
+            print("Kaynak bağlantısı olmayan kayıtlar (İSİG paylaşımı kaldırılmış olabilir; haber bağlantısı elle eklenmeli):")
+            for r in sourceless:
+                print(f"- {r['ad']} ({r.get('tarih')}, {r.get('il') or 'il ?'})")
         return 0
 
     if not changed:
