@@ -145,8 +145,8 @@
      "isKolu": null,
      "olay": "6 katlı bir binada çatı temizliği yaparken düşerek hayatını kaybetti",
      "mesem": false,
-     "kaynakUrl": "https://www.instagram.com/p/Dg5WC4UIdrN/",
-     "not": "İSİG Meclisi paylaşımından otomatik eklendi; tarih paylaşım günüdür.",
+     "kaynakUrl": "https://www.nefes.com.tr/eyupsultanda-temizlik-yaparken-catidan-dusen-15-yasindaki-cocuk-hayatini-kaybetti-170841",
+     "not": "Eyüpsultan'da çalıştığı nalbur adına çatı temizliği yaparken düştü (DHA). İSİG paylaşımı sonradan kaldırıldı.",
      "isig": {
       "no": null,
       "kod": "Dg5WC4UIdrN",
@@ -154,7 +154,8 @@
       "yas": 15,
       "il": "İstanbul",
       "olay": "6 katlı bir binada çatı temizliği yaparken düşerek hayatını kaybetti",
-      "mesem": false
+      "mesem": false,
+      "silindi": true
      }
     },
     {
