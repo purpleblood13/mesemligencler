@@ -56,11 +56,11 @@ jobs:
           echo "$out" | tee -a "$GITHUB_STEP_SUMMARY"
           title="Kayıplar: İSİG sırasında eksik çocuk işçi kaydı"
           num=$(gh issue list --state open --search "in:title \"$title\"" --json number --jq '.[0].number')
-          if echo "$out" | grep -q ": yok$"; then
+          if echo "$out" | grep -q ": yok$" && ! echo "$out" | grep -q "^Kaynak bağlantısı olmayan"; then
             [ -n "$num" ] && gh issue close "$num" --comment "Eksik numara kalmadı."
             exit 0
           fi
           body="$out
 
-          Bu numaralı paylaşımlar otomatik eklenemedi (kalıba uymadı ya da kaçırıldı). Instagram'da İSİG hesabında bulup kodunu \`python scripts/kayiplar/isig_sync.py codes KOD\` ile ekleyin; isim yoksa elle girin."
+          Eksik numaralı paylaşımlar otomatik eklenemedi (kalıba uymadı ya da kaçırıldı). Instagram'da İSİG hesabında bulup kodunu \`python scripts/kayiplar/isig_sync.py codes KOD\` ile ekleyin; isim yoksa elle girin."
           if [ -n "$num" ]; then gh issue edit "$num" --body "$body"; else gh issue create --title "$title" --body "$body"; fi

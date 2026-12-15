@@ -25,7 +25,7 @@ Giriş, şifre ve çerez kullanılmaz. Yalnızca Instagram'ın herkese açık em
 
 - **Saat başı:** `discover`, profilin son ~6 paylaşımına bakar ve yeni çocuk ölümlerini ekler. İSİG günde ~8 paylaşım yaptığı için saatlik bakmak hiçbir paylaşımı kaçırmamak için yeterli.
 - **Her sabah 09:00 (İstanbul):**
-  - `verify`, `isig` kodu olan her kaydı yeniden okur. İSİG'de ad, yaş, il, ölüm nedeni ya da MESEM bilgisi değiştiyse kaydı günceller. Gönderi silinmişse kayıt silinmez, logda görünür.
+  - `verify`, `isig` kodu olan her kaydı yeniden okur. İSİG'de ad, yaş, il, ölüm nedeni ya da MESEM bilgisi değiştiyse kaydı günceller. Gönderi silinmişse kayıt silinmez; `isig.silindi` işaretlenir, ölü Instagram bağlantısı kaldırılır ve kayıt `gaps` çıktısında (GitHub'daki eksikler kaydında) "kaynak bağlantısı olmayan" olarak listelenir. Haber bağlantısı elle eklenir.
   - `gaps`, sıra numarasında atlanan çocukları bulur ve "Kayıplar: İSİG sırasında eksik çocuk işçi kaydı" adlı bir issue açar ya da günceller.
 - Değişiklik varsa bot (`mesemli-sync`) `main`'e commit atar ve Pages yayınını başlatır.
 
