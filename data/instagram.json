@@ -11,6 +11,25 @@
   ],
   "gonderiler": [
     {
+      "code": "DhAreBeNv_3",
+      "tarih": "2026-12-16",
+      "caption": "\"Bize arıza bildirilmedi.\"\n\nİskenderun'da çalıştığı pastanede elektrik akımına kapılarak hayatını kaybeden 16 yaşındaki MESEM öğrencisi Mahir Buğra Karagön için Milli Eğitim Bakanlığı'nın savunmasında bu var: Koordinatör öğretmen işletmeye gitmiş, kimse ona bir arıza söylememiş.\n\nİş güvenliği denetiminde de Çalışma Bakanlığı'nı ve valilikleri gösteriyorlar.\n\nPeki bizi o işyerlerine kim gönderiyor?\n\nMahir'in hesabı sorulsun!\nSorumlular hesap versin!\nMESEM programı iptal edilsin, nitelikli mesleki eğitim istiyoruz!\n\nKaynak: Evrensel, 16 Aralık 2026\n\n#MESEM #MahirBuğraKaragön #İskenderun #ÇocukİşçiliğineHayır #İşCinayeti",
+      "tur": "video",
+      "gorsel": "assets/insta/DhAreBeNv_3_0.webp",
+      "url": "https://www.instagram.com/p/DhAreBeNv_3/",
+      "begeni": 1421,
+      "yorum": 15,
+      "medya": [
+        {
+          "tur": "video",
+          "src": "assets/insta/DhAreBeNv_3_0.mp4",
+          "poster": "assets/insta/DhAreBeNv_3_0.webp",
+          "en": 720,
+          "boy": 1280
+        }
+      ]
+    },
+    {
       "code": "Dg8QSk8N6rW",
       "tarih": "2026-12-14",
       "caption": "Yusuf Tekin “biz de üzülüyoruz” diyor. En az 38 MESEM'li hayatını kaybetti.\n\nMESEM programı iptal edilsin, nitelikli mesleki eğitim istiyoruz!\n\nPatronların bakanı Yusuf Tekin istifa!\n\nSenin iş yerine denetime en son ne zaman geldiler? Yorumlara yaz 👇\n\n#MESEM #MESEMliGençler #YusufTekin #MeslekiEğitim #Çıraklık",
@@ -393,32 +412,13 @@
           "boy": 1280
         }
       ]
-    },
-    {
-      "code": "DgDaLs1xZPR",
-      "tarih": "2026-11-22",
-      "caption": "29 Kasım Pazar, saat 13.00'te Kartal Meydanı'nda DİSK'e bağlı 14 sendikanın yoksulluğa ve yolsuzluğa karşı mitingi var. Biz MESEM'liler ve meslek liselileriz, kendi taleplerimizle oradayız: MESEM programı iptal edilsin, çocuk işçilik yasaklansın!\n\n📍 Buluşma: saat 12.00, Başak Marmaray durağı\nBaşka buluşma noktaları için sayfamıza DM at.\n\nVideoyu bir MESEM'liye, bir meslek liseliye gönder, haberleri kaçırmamak için bizi takip et.\n\n#MESEM #ÇocukİşçiliğineHayır #MESEMliGençler #29KasımKartal",
-      "tur": "video",
-      "gorsel": "assets/insta/DgDaLs1xZPR_0.webp",
-      "url": "https://www.instagram.com/p/DgDaLs1xZPR/",
-      "begeni": 779,
-      "yorum": 52,
-      "medya": [
-        {
-          "tur": "video",
-          "src": "assets/insta/DgDaLs1xZPR_0.mp4",
-          "poster": "assets/insta/DgDaLs1xZPR_0.webp",
-          "en": 720,
-          "boy": 1280
-        }
-      ]
     }
   ],
   "profil": {
     "ad": "MESEM'li Gençler",
     "bio": "MESEM'li Gençler Haberleşme ve Dayanışma Ağı",
-    "gonderiSayisi": 208,
-    "takipci": 55424,
+    "gonderiSayisi": 209,
+    "takipci": 55448,
     "takip": 14,
     "link": null
   }
