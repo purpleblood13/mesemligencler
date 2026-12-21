@@ -11,6 +11,25 @@
   ],
   "gonderiler": [
     {
+      "code": "DhNXoYXN4Gn",
+      "tarih": "2026-12-21",
+      "caption": "MEB'in MESEM sayıları tutmuyor. Bakan Yusuf Tekin bir yılda üç ayrı rakam verdi:\n\nHaziran: 2016'dan bu yana 13 öğrenci hayatını kaybetti.\nEylül: sadece son iki yılda 37.\nAralık: sekiz yılın toplamı 18.\n\nİş kazası sayısı da eylülde 9.950'ydi, üç ay sonra 6.457'ye indi. Aradaki 3.493 kaza kayıtlardan düştü.\n\nMuhammed Salih 15 yaşındaydı. Mahir Buğra 16. Halil İbrahim Yağız 17 yaşındaydı ve işe başladığı ilk gün hayatını kaybetti.\n\nBiz sayı değiliz. Bakanlık hayatını kaybeden her MESEM'linin adını, yaşını, nerede ve nasıl hayatını kaybettiğini açıklasın. Gerçek verileri istiyoruz!\n\nMESEM programı iptal edilsin! Nitelikli mesleki eğitim hakkımız sağlansın! Yusuf Tekin istifa!\n\nKaynak: BirGün, 20 Aralık 2026 · MEB'in soru önergesi yanıtları\n\n#MESEM #MESEMliGençler #ÇocukİşçiliğiDeğilEğitim #İşCinayetleri #YusufTekin",
+      "tur": "video",
+      "gorsel": "assets/insta/DhNXoYXN4Gn_0.webp",
+      "url": "https://www.instagram.com/p/DhNXoYXN4Gn/",
+      "begeni": 319,
+      "yorum": 2,
+      "medya": [
+        {
+          "tur": "video",
+          "src": "assets/insta/DhNXoYXN4Gn_0.mp4",
+          "poster": "assets/insta/DhNXoYXN4Gn_0.webp",
+          "en": 720,
+          "boy": 1280
+        }
+      ]
+    },
+    {
       "code": "DhKw6fDtRZn",
       "tarih": "2026-12-20",
       "caption": "\"Sen ne kadar alıyorsun?\"\n\"Ben almıyorum.\"\n\nAsgari ücret açıklanmadan önce İstanbul Ümraniye'de MESEM'li gençlere sorduk: Ne kadar olur? Aldığın para yetiyor mu? Bir aile kaç parayla geçinir?\n\nSence asgari ücret kaç olmalı? Yorumlara yaz.\n\n#MESEM #AsgariÜcret #Mesemli #GençİşÇİ #ÇocukİşÇiliği",
@@ -393,32 +412,13 @@
           "boy": 1280
         }
       ]
-    },
-    {
-      "code": "DgM2ZqrNaH3",
-      "tarih": "2026-11-26",
-      "caption": "Dün 25 Kasım Kadına Yönelik Şiddete Karşı Uluslararası Mücadele Günü'ydü. MESEM'de kız çocukları \"mesleki eğitim\" adı altında taciz, şiddet ve mobbing sarmalında sömürülüyor.\n\nSivas'ta bir öğrenci tacize uğradığını, okulun \"İş yeriyle aranızda\" dediğini anlattı. Balıkesir'de bir ailenin istismarla suçladığı işveren, haberlere göre kızlarını kaçırdı, sonra yakalanıp tutuklandı.\n\nSusmayacağız! Sorumlular hesap versin, MESEM programı iptal edilsin! Meslek eğitimi adı altında tacize, mobbinge son!\n\n👉 Videoyu bir MESEM'liye gönder, haberleri kaçırmamak için bizi takip et.\n\n#25Kasım #MESEM #ÇocukİşçiliğineHayır #MESEMliGençler",
-      "tur": "video",
-      "gorsel": "assets/insta/DgM2ZqrNaH3_0.webp",
-      "url": "https://www.instagram.com/p/DgM2ZqrNaH3/",
-      "begeni": 4788,
-      "yorum": 78,
-      "medya": [
-        {
-          "tur": "video",
-          "src": "assets/insta/DgM2ZqrNaH3_0.mp4",
-          "poster": "assets/insta/DgM2ZqrNaH3_0.webp",
-          "en": 720,
-          "boy": 1280
-        }
-      ]
     }
   ],
   "profil": {
     "ad": "MESEM'li Gençler",
     "bio": "MESEM'li Gençler Haberleşme ve Dayanışma Ağı",
-    "gonderiSayisi": 210,
-    "takipci": 55363,
+    "gonderiSayisi": 211,
+    "takipci": 55335,
     "takip": 14,
     "link": null
   }
