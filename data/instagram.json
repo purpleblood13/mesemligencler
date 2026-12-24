@@ -11,6 +11,25 @@
   ],
   "gonderiler": [
     {
+      "code": "DhVf2eytP4H",
+      "tarih": "2026-12-24",
+      "caption": "\"MESEM'i biz tercih ettik, söylenmeye hakkımız yok!\" Bu yorumu videolarımızın altında sürekli görüyoruz. Cevabımız bu videoda.\n\nElmayla armut arasında seçim yapmak tercihtir. Çürük elmayla aç kalmak arasında bırakılmak tercih değildir. Bir yanda üç kuruşa, denetimsiz işyerlerinde uzun saatler, öbür yanda diplomalı işsizlik var. Ailenin parası yoksa önündeki kapı da tek: sanayi.\n\nBizi bu kıskaca sokanlara itiraz etmek en meşru hakkımız!\n\n✊ İhtiyacı olan her öğrenciye burs!\n✊ MESEM programı iptal edilsin!\n✊ Nitelikli mesleki eğitim hakkımızı istiyoruz!\n\nSen MESEM'e nasıl geldin, önünde başka hangi seçenek vardı? Yorumlara yaz. Videoyu \"siz tercih ettiniz\" diyenlere gönder.\n\n#mesem #mesemligençler #tercih #çocukişçiliği #meslekieğitim",
+      "tur": "video",
+      "gorsel": "assets/insta/DhVf2eytP4H_0.webp",
+      "url": "https://www.instagram.com/p/DhVf2eytP4H/",
+      "begeni": 748,
+      "yorum": 9,
+      "medya": [
+        {
+          "tur": "video",
+          "src": "assets/insta/DhVf2eytP4H_0.mp4",
+          "poster": "assets/insta/DhVf2eytP4H_0.webp",
+          "en": 720,
+          "boy": 1280
+        }
+      ]
+    },
+    {
       "code": "DhQp5ectxsp",
       "tarih": "2026-12-22",
       "caption": "Asgari ücret açıklandı: 36.521 TL. Daha cebimize girmeden açlık sınırının altında kaldı!\n\nTürk-İş'in kasım hesabına göre 4 kişilik bir ailenin sadece mutfak masrafı 39.508 TL. Asgari ücret bunun 2.987 TL gerisinde.\n\n2027'de MESEM'liler ne alacak?\n🔴 Çırak (9, 10, 11. sınıf): en az 10.956 TL\n🔴 Kalfa (12. sınıf): en az 18.260 TL\n\nÇırağın eline günde 365 TL geçiyor. Yol mu ödeyelim, karnımızı mı doyuralım, eve mi destek olalım?\n\nSefalet ücretini kabul etmiyoruz!\nAsgari ücret yoksulluk sınırının üstüne çıkarılsın!\nMESEM programı iptal edilsin!\n\nSen ne kadar alıyorsun, ay sonunu getirebiliyor musun? Yorumlara yaz, bu videoyu bir MESEM'liye gönder.\n\nÇırak ve kalfa tutarları, net asgari ücretin yasal alt oranlarına (%30 ve %50) göre hesaplandı.\n\n#MESEM #AsgariÜcret #AçlıkSınırı #MESEMliGençler #Çırak",
@@ -372,53 +391,13 @@
           "boy": 1280
         }
       ]
-    },
-    {
-      "code": "DgVAbLbDaIw",
-      "tarih": "2026-11-29",
-      "caption": "KÖLE DEĞİL ÖĞRENCİYİZ!\n\nMESEM'DE SÖMÜRÜYE SON!\n\nMESEM'liler olarak biz de sendikaların çağrısıyla Kartal Meydan'da haklarımızı savunmak için bir aradaydık!\n\n#Kartal #MESEM #ÇocukİşçilikYasaklansın",
-      "tur": "carousel",
-      "gorsel": "assets/insta/DgVAbLbDaIw_0.webp",
-      "url": "https://www.instagram.com/p/DgVAbLbDaIw/",
-      "begeni": 1550,
-      "yorum": 55,
-      "medya": [
-        {
-          "tur": "image",
-          "src": "assets/insta/DgVAbLbDaIw_0.webp",
-          "poster": null,
-          "en": 1080,
-          "boy": 719
-        },
-        {
-          "tur": "image",
-          "src": "assets/insta/DgVAbLbDaIw_1.webp",
-          "poster": null,
-          "en": 1080,
-          "boy": 719
-        },
-        {
-          "tur": "image",
-          "src": "assets/insta/DgVAbLbDaIw_2.webp",
-          "poster": null,
-          "en": 1080,
-          "boy": 719
-        },
-        {
-          "tur": "image",
-          "src": "assets/insta/DgVAbLbDaIw_3.webp",
-          "poster": null,
-          "en": 1080,
-          "boy": 720
-        }
-      ]
     }
   ],
   "profil": {
     "ad": "MESEM'li Gençler",
     "bio": "MESEM'li Gençler Haberleşme ve Dayanışma Ağı",
-    "gonderiSayisi": 212,
-    "takipci": 55287,
+    "gonderiSayisi": 213,
+    "takipci": 55975,
     "takip": 14,
     "link": null
   }
