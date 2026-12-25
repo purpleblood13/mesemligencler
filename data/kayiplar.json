@@ -3,7 +3,7 @@
  "yillar": [
   {
    "yil": 2026,
-   "isigSayisi": 81,
+   "isigSayisi": 87,
    "kisiler": [
     {
      "ad": "Umut Emin Kaya",
@@ -136,6 +136,26 @@
      "mesem": true,
      "kaynakUrl": "https://x.com/isigmeclisi/status/2045481299750609263?s=20",
      "not": "MESEM işareti bircocukeksik.org kaydından alındı; kayıt metninde MESEM ibaresi geçmiyor"
+    },
+    {
+     "ad": "Sait Ali Ölgen",
+     "yas": 14,
+     "il": "Antalya",
+     "tarih": "2026-12-26",
+     "isKolu": null,
+     "olay": "İnşaat halindeki bir işyerinde bodrum kattaki atık malzemeleri dışarı çıkarmak için ustası ile bindikleri 'yük asansörü'nün çelik halatından boşalarak devrilmesi sonucu yaklaşık 6 metre yükseklikten beton zemine düşerek yaralandı. İki gündür tedavi gördüğü hastanede hayatını kaybetti",
+     "mesem": false,
+     "kaynakUrl": "https://www.instagram.com/p/DhY2AIbIc1S/",
+     "not": "İSİG Meclisi paylaşımından otomatik eklendi; tarih paylaşım günüdür.",
+     "isig": {
+      "no": 87,
+      "kod": "DhY2AIbIc1S",
+      "ad": "Sait Ali Ölgen",
+      "yas": 14,
+      "il": "Antalya",
+      "olay": "İnşaat halindeki bir işyerinde bodrum kattaki atık malzemeleri dışarı çıkarmak için ustası ile bindikleri 'yük asansörü'nün çelik halatından boşalarak devrilmesi sonucu yaklaşık 6 metre yükseklikten beton zemine düşerek yaralandı. İki gündür tedavi gördüğü hastanede hayatını kaybetti",
+      "mesem": false
+     }
     },
     {
      "ad": "İshak Yusuf Pala",
