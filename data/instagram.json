@@ -11,6 +11,25 @@
   ],
   "gonderiler": [
     {
+      "code": "DhdEkOjNDiP",
+      "tarih": "2026-12-27",
+      "caption": "MESEM'liler, tiyatroda buluşuyoruz! 🎭\n\nÜç genç, on beş yaşında, küçük bir kasabada sıkışıp kalmış. Biri soruyor: \"Ben daha iyisini hak etmiyor muyum? Herkes hak etmez mi?\"\n\nBu soruyu atölyede, şantiyede biz de soruyoruz. Tiyatro Kontra'nın Ada Kasabası oyununu MESEM'liler olarak birlikte izliyoruz. İstanbul'daki MESEM'lileri bekliyoruz!\n\n📅 10 Ocak Pazar\n🕖 19.00\n📍 Sancaktepe\n\nKatılmak için profilimizdeki linkten katılım formunu doldurun. İş yerinden, sınıftan arkadaşlarınızı da etiketleyin, birlikte gelin!\n\nYazan: Simon Longman\nYöneten: Efe Uzuner\nOynayanlar: Berfin Taş, İbrahim Çavdar, Yağmur Ceren Bulman\n\n#MESEM #MESEMliGençler #AdaKasabası #Sancaktepe #tiyatro",
+      "tur": "video",
+      "gorsel": "assets/insta/DhdEkOjNDiP_0.webp",
+      "url": "https://www.instagram.com/p/DhdEkOjNDiP/",
+      "begeni": 42,
+      "yorum": 0,
+      "medya": [
+        {
+          "tur": "video",
+          "src": "assets/insta/DhdEkOjNDiP_0.mp4",
+          "poster": "assets/insta/DhdEkOjNDiP_0.webp",
+          "en": 720,
+          "boy": 1280
+        }
+      ]
+    },
+    {
       "code": "DhYJPDNNc6E",
       "tarih": "2026-12-25",
       "caption": "\"Her öğrenciye burs diyorsunuz da, kaynak nerede?\"\n\nKaynak bütçede. 2027'de faize 3 trilyon 975 milyar lira ayrıldı. Şirketlerden alınmayacak kurumlar vergisi 1 trilyon 79 milyar lira. Faize giden para lise öğrencilerine bölünse, öğrenci başına ayda 63 bin lira düşerdi.\n\nZengine gelince trilyonlar bulunuyor, ihtiyacı olan öğrenciye gelince \"kaynak yok\" deniyor. Bizi patronların insafına bırakmak bir tercih. Bedelini de biz ödüyoruz: 2025 ve 2026'da 9.950 MESEM öğrencisi iş kazası geçirdi, 37 arkadaşımız hayatını kaybetti.\n\nMesleği okulda, donanımlı atölyelerde, öğretmenlerimizle öğrenmek istiyoruz.\n\nİhtiyacı olan her öğrenciye burs!\nMESEM programı iptal edilsin!\nNitelikli mesleki eğitim hakkımızı istiyoruz!\n\nSence bu para kime harcanmalı? Yorumlara yaz, videoyu sınıf arkadaşlarına gönder.\n\n#mesem #meslekiegitim #burs #bütçe2027 #çocukişçiliği",
@@ -372,32 +391,13 @@
           "boy": 1280
         }
       ]
-    },
-    {
-      "code": "Dgacp2SNQVM",
-      "tarih": "2026-12-01",
-      "caption": "Çocukları işçilikten korumaya ayrılan para 2023'te 41 milyon liraydı. 2025'te bin liraya indi, 2027 bütçesinde ise sıfır.\n\nResmi verilere göre 1,5 milyon, alan araştırmalarına göre 4 milyonu aşkın çocuk işçi var. Bakanlığın hedefi sadece 32 bin. Her 100 bin işçiye 2,8 müfettiş düşüyor. Sermayeye giden vergi muafiyetleri ise 4 trilyon 878 milyar lira.\n\nPatronlara Çalışma Bakanlığı! Çocuk işçiliğe son, MESEM programı iptal edilsin!\n\n📌 Kaynak: Genç Hayat, \"Patronlara 'Çalışma' Bakanlığı\" (25 Kasım 2026)\n\n#MESEM #çocukişçiliği #bütçe2027 #işcinayetleri #ÇalışmaBakanlığı",
-      "tur": "video",
-      "gorsel": "assets/insta/Dgacp2SNQVM_0.webp",
-      "url": "https://www.instagram.com/p/Dgacp2SNQVM/",
-      "begeni": 691,
-      "yorum": 11,
-      "medya": [
-        {
-          "tur": "video",
-          "src": "assets/insta/Dgacp2SNQVM_0.mp4",
-          "poster": "assets/insta/Dgacp2SNQVM_0.webp",
-          "en": 720,
-          "boy": 1280
-        }
-      ]
     }
   ],
   "profil": {
     "ad": "MESEM'li Gençler",
     "bio": "MESEM'li Gençler Haberleşme ve Dayanışma Ağı",
-    "gonderiSayisi": 214,
-    "takipci": 56083,
+    "gonderiSayisi": 215,
+    "takipci": 56012,
     "takip": 14,
     "link": null
   }
