@@ -1,5 +1,5 @@
 # Haftalık/periyodik veri botları. Ayrıntı: scripts/sync/README.md
-#   Meclis Önergeleri: her pazartesi 04:00 (İstanbul) TBMM'deki MESEM yazılı soru önergeleri
+#   Meclis Önergeleri: her pazartesi 04:00 (İstanbul) TBMM'deki MESEM yazılı soru önergeleri ve gelen cevaplar
 #   Haberler: 3 günde bir 04:00, Evrensel, Cumhuriyet, Bianet, BirGün, T24
 #   Mektuplarımız: 27 Kasım 2026'dan itibaren 2 haftada bir cuma 04:00, Genç Hayat MESEM dosyası
 name: Veri botları
@@ -52,6 +52,15 @@ jobs:
       - name: Meclis önergeleri
         if: steps.pick.outputs.is == 'onergeler'
         run: python3 scripts/sync/tbmm.py
+
+      # Cevaplar taranmış PDF olarak yayımlanıyor; metni okumak için OCR gerekir.
+      - name: OCR (tesseract, Türkçe)
+        if: steps.pick.outputs.is == 'onergeler'
+        run: sudo apt-get update -q && sudo apt-get install -y -q tesseract-ocr tesseract-ocr-tur
+
+      - name: Önergelere verilen cevaplar
+        if: steps.pick.outputs.is == 'onergeler'
+        run: python3 scripts/sync/cevaplar.py
 
       - name: Haberler
         if: steps.pick.outputs.is == 'haberler'

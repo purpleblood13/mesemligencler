@@ -91,6 +91,20 @@
 .post__more { display: inline-block; margin-top: .7rem; color: var(--c1); font-weight: 600; font-size: .95rem; text-decoration: none; position: relative; z-index: 2; }
 a.post__more:hover { text-decoration: underline; }
 
+/* ---------- Önergeye verilen cevap ---------- */
+.answer__toggle {
+  display: inline-block; margin: .7rem 0 0 1.25rem; padding: 0; border: 0; background: none; cursor: pointer;
+  font: inherit; font-weight: 600; font-size: .95rem; color: var(--ink); text-decoration: underline; text-underline-offset: .2em;
+}
+.answer__toggle:hover { color: var(--c1); }
+.answer { margin-top: 1rem; padding: 1.25rem 1.25rem 1.4rem; border-radius: 12px; background: var(--surface); border-left: 3px solid var(--c1); }
+.answer h4 { margin: 0; font-family: var(--font-display); font-size: 1.12rem; font-weight: 650; line-height: 1.25; }
+.post__body .answer p { color: var(--ink); margin: .85em 0 0; line-height: 1.65; overflow-wrap: anywhere; }
+.post__body .answer .answer__when { color: var(--muted); margin-top: .2rem; font-size: .92rem; }
+.post__body .answer .answer__note { color: var(--muted); margin-top: 1.25rem; padding-top: 1rem; border-top: 1px solid var(--line); font-size: .9rem; line-height: 1.5; }
+.answer__note a, .answer__none a { color: var(--ink); }
+.post__body .answer__none { font-size: .95rem; }
+
 /* ---------- Önerge şablonu ---------- */
 .post__media--tpl { aspect-ratio: 4 / 5; border-radius: 6px; background: #161111; container-type: inline-size; }
 .post--motion .carousel__count { display: none; }
@@ -129,12 +143,20 @@ a.post__more:hover { text-decoration: underline; }
   padding: 4cqw 5cqw; text-wrap: balance; box-shadow: 0 1.5cqw 5cqw rgb(0 0 0 / .4);
 }
 
+.tpl__asked { background: #fff; color: #262222; font-weight: 700; font-size: 2.9cqw; line-height: 1.2; padding: 1.3cqw 2.6cqw; text-align: center; }
+
 .tpl--paper {
   background: #f6f4f2; color: #383434;
   display: flex; flex-direction: column; justify-content: center; gap: 2.6cqw;
   padding: 9cqw 9cqw 18cqw; text-align: center;
 }
 .tpl--paper p { margin: 0; font-size: 3.25cqw; font-weight: 500; line-height: 1.5; text-wrap: pretty; }
+/* Uzun sorular slayda sığmaz; kesilmesin diye slaytın içinde kayar. */
+.tpl__scroll {
+  flex: 0 1 auto; min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 2.6cqw;
+  position: relative; z-index: 1; padding-right: 1.5cqw; scrollbar-width: thin; scrollbar-color: rgb(208 32 42 / .55) transparent;
+}
+.tpl__scroll p { flex: none; }
 .tpl__title { margin: 0 0 1cqw; color: #d0202a; font-family: inherit; font-weight: 800; font-size: 4.5cqw; line-height: 1.15; letter-spacing: -0.005em; text-wrap: balance; }
 .tpl__foot {
   position: absolute; inset: auto 0 0; height: 22cqw;
