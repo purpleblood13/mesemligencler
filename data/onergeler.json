@@ -1,5 +1,55 @@
 [
  {
+  "vekil": "Selma Aliye Kavaf",
+  "parti": "CHP",
+  "il": "Manisa",
+  "tur": "Yazılı soru",
+  "esasNo": "7/57301",
+  "tarih": "2026-12-17",
+  "muhatap": "Milli Eğitim Bakanı",
+  "konu": "MESEM kapsamında staj yaptıkları işletmelerde iş kazası sonucu hayatını kaybeden öğrencilere ilişkin.",
+  "sorular": [
+   "MESEM öğrencilerinin çalıştığı işletmelerin iş sağlığı ve güvenliği açısından denetimi hangi kurum tarafından ve ne sıklıkla yapılmaktadır?",
+   "Çok tehlikeli sınıftaki işyerlerinde MESEM öğrencisi çalıştırılması yasaklanmış mıdır?",
+   "Ölümlü kazaların yaşandığı işletmelerin MESEM programından çıkarılmasına ilişkin uygulama bulunmakta mıdır?"
+  ],
+  "url": "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/82d474fd-83fb-4512-895e-01a2978fa27f",
+  "kaynakTuru": "TBMM",
+  "durum": "15 Günlük Cevaplanma Süresi Devam Ediyor"
+ },
+ {
+  "vekil": "Selma Aliye Kavaf",
+  "parti": "CHP",
+  "il": "Manisa",
+  "tur": "Yazılı soru",
+  "esasNo": "7/57295",
+  "tarih": "2026-12-17",
+  "muhatap": "Milli Eğitim Bakanı",
+  "konu": "2026-2027 eğitim öğretim yılında MESEM bünyesindeki öğrenci sayısına ilişkin.",
+  "sorular": [
+   "MESEM öğrencilerinin haftalık kaç gün işletmede, kaç gün okulda eğitim aldığı denetlenmekte midir?",
+   "MESEM programını tamamlayan öğrencilerin istihdam oranı nedir?",
+   "MESEM'e kayıtlı öğrencilerin ortaöğretim diplomaprogramlarına geçiş oranı nedir?"
+  ],
+  "url": "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/24f532a7-d10f-491c-8b73-01a2979117f7",
+  "kaynakTuru": "TBMM",
+  "durum": "15 Günlük Cevaplanma Süresi Devam Ediyor"
+ },
+ {
+  "vekil": "Selma Aliye Kavaf",
+  "parti": "CHP",
+  "il": "Manisa",
+  "tur": "Yazılı soru",
+  "esasNo": "7/57293",
+  "tarih": "2026-12-17",
+  "muhatap": "Milli Eğitim Bakanı",
+  "konu": "MESEM kapsamındaki öğrencilere ödenen ücrete ilişkin.",
+  "sorular": [],
+  "url": "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/885df2dc-1a93-4f6d-a669-01a29c9eea2b",
+  "kaynakTuru": "TBMM",
+  "durum": "15 Günlük Cevaplanma Süresi Devam Ediyor"
+ },
+ {
   "vekil": "Mahmut Tanal",
   "parti": "Yeni Parti",
   "il": "Şanlıurfa",
@@ -247,7 +297,23 @@
    "Bakanlığınız, Halil İbrahim Yağız’ın ailesine ve MESEM’de hayatını kaybeden diğer öğrencilerin ailelerine hukuki, psikososyal ve ekonomik destek sağlamakta mıdır?"
   ],
   "url": "https://www.tbmm.gov.tr/Denetim/Yazili-Soru-Onergesi-Detay/bcc36bc2-dbcd-43e4-846f-01a211b30112",
-  "kaynakTuru": "TBMM"
+  "kaynakTuru": "TBMM",
+  "durum": "Cevaplandı",
+  "cevap": {
+   "tarih": "2026-12-21",
+   "pdf": "https://cdn.tbmm.gov.tr/KKBSPublicFile/D28/Y5/T7/WebOnergeMetni/29c704e1-b240-4eaa-9b66-5e8762047ccd.pdf",
+   "metin": [
+    "Öğrencilerin işletmelerde mesleki eğitim göreceği işletmeler, Milli Eğitim Bakanlığı Ortaöğretim Kurumları Yönetmeliği'nin 142'nci maddesi uyarınca işletme belirleme komisyonlarınca belirlenmektedir. Bakanlığımızın 2024/36 sayılı Mesleki Eğitimde İş Sağlığı ve Güvenliği Genelgesi kapsamında işletmelerin iş sağlığı ve güvenliği tedbirlerini alması ve bu tedbirlerin valiliklerce takip edilmesi öngörülmektedir. Anılan Yönetmelik'in 127'nci maddesi uyarınca koordinatör öğretmenler, okul müdürlüğünce hazırlanan program çerçevesinde işletmeleri ziyaret ederek eğitimin öğretim programına uygunluğunu ve sözleşmenin uygulanmasını takip etmektedir.",
+    "Bakanlığımıza bağlı okul ve kurumlarda görev yapan personelin mevzuatla belirlenen ödev ve sorumluluklarına veya kanuni yasaklara aykırı hareket ettiğine ilişkin somut ihbar ve şikâyetler üzerine, yetkili makamın oluru ile müfettişlerce inceleme veya soruşturma yürütülmektedir. İddiaların doğrulanması hâlinde fiilin niteliğine ve ağırlığına göre ilgili mevzuatta öngörülen yaptırımlar yetkili makama teklif edilmektedir.",
+    "Gaziantep Valiliğince konuya ilişkin olarak;",
+    "Gaziantep Valiliğinin 13.11.2026 tarihli ve E-16233601-663.07-176014988 sayılı Valilik Oluru kapsamında başlatılan inceleme-soruşturmanın devam ettiği,",
+    "Öğrencinin eğitim gördüğü işletmenin vergi levhası, ustalık belgesi yerine kabul edilen diploma, usta öğreticilik belgesi ve ticaret siciline ilişkin belgeler esas alınarak mesleki eğitim işletmesi olarak kabul edildiği ve işletmeye Halil Yağız dâhil toplam iki öğrenci gönderildiği,",
+    "İşletme tarafından öğrenciye 22 Eylül 2026 tarihinde temel iş sağlığı ve güvenliği eğitimi verildiği, bu eğitimin belgelendirildiği ve işe giriş muayenesine ilişkin belgenin düzenlendiği, ayrıca işletmenin bir ortak sağlık ve güvenlik birimiyle iş sağlığı ve güvenliği profesyoneli hizmet sözleşmesi imzaladığı,",
+    "Öğrencinin velisinin 24 Eylül 2026 tarihinde işletmelerde mesleki eğitim sözleşmesini imzaladığı ve sözleşmede işletmenin diğer birimlerinde veya iş için gidilen uygulama alanlarında eğitim almasına izin verdiğini el yazısıyla belirttiği,",
+    "Olayın ardından ilgili mercilere zamanında bilgi verildiğinin işletme tarafından beyan edildiği, İl Milli Eğitim Müdürlüğüne bağlı yetkililerce öğrencinin ailesinin ziyaret edildiği,",
+    "bildirilmiştir."
+   ]
+  }
  },
  {
   "vekil": "Öznur Bartin",
