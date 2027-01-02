@@ -1,6 +1,8 @@
 /* Meclis önergeleri: her önerge, Emek Partisi'nin "SORU ÖNERGESİ" Instagram
    şablonundaki gibi kaydırmalı bir gönderi. Kapak (koyu zemin, beyaz etiket,
-   kırmızı şerit, büyük cümle), sorular (açık zemin, kırmızı başlık) ve künye. */
+   kırmızı şerit, büyük cümle), sorular (açık zemin, kırmızı başlık) ve künye.
+   Bakanlık cevap verdiyse metni slaytların altında açılır (data/onergeler.json: cevap, durum;
+   scripts/sync/cevaplar.py). */
 (() => {
   "use strict";
   const mount = document.querySelector("[data-list]");
@@ -28,6 +30,8 @@
   };
   const LINK_LABEL = { TBMM: "TBMM kaydını aç", Haber: "Haberini oku", "Vekil sitesi": "Açıklamayı oku" };
 
+  const UNANSWERED = "Cevaplanmadığı Gelen Kağıtlarda İlan Edildi";
+
   const byDateDesc = (a, b) => String(b.tarih || "").localeCompare(String(a.tarih || ""));
 
   /** "Milli Eğitim Bakanı" -> "MİLLİ EĞİTİM BAKANINA SORDU!"; başka biçimlerde genel başlık. */
@@ -35,6 +39,30 @@
     const m = o.muhatap || "";
     if (o.tur === "Yazılı soru" && /Bakanı$/.test(m)) return `${upper(m)}NA SORDU!`;
     return o.tur === "Meclis araştırması" ? "ARAŞTIRILMASINI İSTEDİĞİ KONULAR" : "ÖNERGEDEKİ SORULAR";
+  }
+
+  /** Aynı gün aynı özetle birkaç bakana verilen önergeler kapakta karışmasın diye kime sorulduğu yazılır. */
+  function askedLine(o) {
+    return /Bakanı$/.test(o.muhatap || "") ? `<span class="tpl__asked">${MG.esc(o.muhatap)}na soruldu</span>` : "";
+  }
+
+  function answerHtml(o) {
+    const a = o.cevap;
+    if (!a) return o.durum === UNANSWERED ? '<p class="answer__none">Bakanlık bu önergeyi süresi içinde cevaplamadı.</p>' : "";
+    const pdf = MG.safeUrl(a.pdf);
+    const original = pdf ? `<a href="${MG.esc(pdf)}" target="_blank" rel="noopener">Cevabın aslını aç (PDF)</a>` : "";
+    if (!a.metin?.length) return original ? `<p class="answer__none">Bakanlık cevap verdi. ${original}</p>` : "";
+    const id = `cevap-${MG.esc(String(o.esasNo).replace(/\W/g, "-"))}`;
+    const who = /Bakanı$/.test(o.muhatap || "") ? `${o.muhatap}nın cevabı` : "Bakanlığın cevabı";
+    const when = [MG.formatDate(a.tarih), /^Süresi Geçtikten/.test(o.durum || "") ? "süresi geçtikten sonra" : ""].filter(Boolean).join(", ");
+    return `
+      <button class="answer__toggle" type="button" aria-expanded="false" aria-controls="${id}">Bakanlığın cevabını oku</button>
+      <section class="answer" id="${id}" hidden>
+        <h4>${MG.esc(who)}</h4>
+        ${when ? `<p class="answer__when">${MG.esc(when)}</p>` : ""}
+        ${a.metin.map((p) => `<p>${MG.esc(p)}</p>`).join("")}
+        <p class="answer__note">Bu metin, TBMM'deki taranmış belgeden bilgisayarla okundu; harf ve rakam hatası olabilir. ${original}</p>
+      </section>`;
   }
 
   function partyMark(o, party) {
@@ -52,6 +80,7 @@
         <div class="tpl__center">
           <span class="tpl__ribbon">${MG.esc(upper(o.vekil))}${o.parti ? ` <small>${MG.esc(upper(o.parti))}</small>` : ""}</span>
           <p class="tpl__panel">${MG.esc(o.konu)}</p>
+          ${askedLine(o)}
         </div>
         ${partyMark(o, party)}
       </section>`;
@@ -62,7 +91,7 @@
     return `
       <section class="carousel__slide tpl tpl--paper" aria-label="Sorular">
         <h4 class="tpl__title">${MG.esc(questionsHeading(o))}</h4>
-        ${o.sorular.map((s) => `<p>${MG.esc(s)}</p>`).join("")}
+        <div class="tpl__scroll" tabindex="0" role="group" aria-label="Soruların tamamı">${o.sorular.map((s) => `<p>${MG.esc(s)}</p>`).join("")}</div>
         <span class="tpl__foot" aria-hidden="true"></span>
       </section>`;
   }
@@ -74,6 +103,7 @@
       ["Esas no", o.esasNo],
       ["Tarih", MG.formatDate(o.tarih)],
       ["Muhatap", o.muhatap],
+      ["Durum", o.durum === UNANSWERED ? "Süresi içinde cevaplanmadı" : o.durum],
     ].filter(([, v]) => v);
     return `
       <section class="carousel__slide tpl tpl--paper tpl--info" aria-label="Künye">
@@ -108,6 +138,7 @@
         <div class="post__body">
           <p><b>${MG.esc(o.vekil)}</b> ${MG.esc(o.konu)}</p>
           ${url ? `<a class="post__more" href="${MG.esc(url)}" target="_blank" rel="noopener">${MG.esc(LINK_LABEL[o.kaynakTuru] || "Kaynağı aç")}</a>` : ""}
+          ${answerHtml(o)}
         </div>
       </article>`;
   }
@@ -122,5 +153,14 @@
     searchLabel: "Vekil adı ya da konu ara",
     noun: "önerge",
     batch: 8,
+  });
+
+  mount.addEventListener("click", (e) => {
+    const btn = e.target.closest(".answer__toggle");
+    if (!btn) return;
+    const open = btn.getAttribute("aria-expanded") !== "true";
+    document.getElementById(btn.getAttribute("aria-controls")).hidden = !open;
+    btn.setAttribute("aria-expanded", String(open));
+    btn.textContent = open ? "Cevabı kapat" : "Bakanlığın cevabını oku";
   });
 })();
